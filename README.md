@@ -1,43 +1,43 @@
-👋 Hi there, I'm Ayush
+# Ayush Kumar
 
-🚀 Full-Stack Developer | MERN & Next.js Specialist | Automation & AI Integrations | API Architect
+**Full-Stack Software Developer · Backend Systems · AI & Workflow Automation**
 
-## 💻 About Me
+I build web applications and APIs that simplify real business workflows. With nearly three years of software development experience, I focus on reliable backend services, practical AI integrations, and responsive interfaces using Node.js, TypeScript, React, and Next.js.
 
-I'm a passionate developer focused on building scalable full-stack applications, modern APIs, and automation-driven web systems. Over the years, I've worked across CRM automation, AI-powered QA tooling, civic platforms, LMS systems, and admin panels — shipping production apps end-to-end with React, Next.js, Node.js, and SQL/NoSQL databases.
+[Portfolio](https://ayush07.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/ayush-kumar-3b9798270/) · [Email](mailto:ayushkumarakt@gmail.com) · Gurugram, India
 
-I love working with:
+---
 
-- ⚛️ React.js & Next.js (Core expertise)
-- 🟩 Node.js & Express.js (Advanced)
-- 🍃 MongoDB | 🐬 MySQL
-- ☁️ AWS (S3, EC2)
-- 🔐 JWT, OAuth2, RBAC
-- 🧠 AI/LLM integrations — OpenAI & Google Gemini
+## Selected projects
 
-## 🔨 Tech Stack
+| Project | What it demonstrates | Explore |
+| --- | --- | --- |
+| **PageProof** | Accessibility auditing with Playwright and axe, durable scan reports, and idempotent usage metering via Stripe (sandbox). | [Repository](https://github.com/Ayush-2302/PageProof) |
+| **Cadre UI** | React 19 and TypeScript design system with semantic tokens, a contrast-aware theme builder, reusable components, and a registry CLI. | [Repository](https://github.com/Ayush-2302/cadre-ui) |
+| **FlowGuard** | Document retrieval with user access controls, source references, and a credential-free runnable local demo adapted from my Docubase RAG project. | [Repository](https://github.com/Ayush-2302/flowguard) · [Runnable release](https://github.com/Ayush-2302/flowguard/releases/tag/v0.2.0-rag) |
+| **Paytm Flow** | Hackathon prototype for gig-worker finances, with an integer-paise ledger, idempotent payout processing, and income forecasting using simulated data. | [Repository](https://github.com/Ayush-2302/Paytm_wallet) |
+| **ClipForge** | My work on a SupoClip-based video clipping project, including transcription fallback and social publishing integrations. See the repository for upstream attribution and license restrictions. | [Repository](https://github.com/Ayush-2302/clipforge) |
 
-```
-Frontend    : React.js, Next.js, Redux, HTML5, CSS3, Tailwind CSS, JavaScript (ES6+), TypeScript
-Backend     : Node.js, Express.js, FastAPI, REST APIs, WebSockets
-Database    : MongoDB, MySQL
-DevOps      : AWS (S3, EC2), Vercel, Netlify, Git, GitHub
-Tools       : Postman, Playwright, Salesforce API, Wrike API, Gmail API
-```
+## Engineering experience
 
-## 📫 Connect with Me
+- **Backend engineering:** REST APIs, authentication and role-based authorization, asynchronous processing, WebSockets, webhook integrations, and database modeling.
+- **Business automation:** CRM and task-management integrations, internal operational tools, reconciliation workflows, and reporting automation.
+- **AI systems:** Document retrieval, LLM-guided workflows, classification, structured responses, and automated quality checks using Gemini and OpenAI.
+- **Frontend engineering:** Responsive dashboards, reusable components, design systems, accessibility awareness, and visual regression testing.
 
-- LinkedIn: linkedin.com/in/ayush-kumar-3b9798270
-- Twitter: @ayushku48810879
-- Email: ayushkumarakt@gmail.com
-- Portfolio: ayush07.netlify.app
+## Technical stack
 
-## 📊 GitHub Stats
+| Area | Technologies |
+| --- | --- |
+| **Languages** | JavaScript, TypeScript, Python |
+| **Backend** | Node.js, Express.js, FastAPI, REST APIs, WebSockets |
+| **Frontend** | React, Next.js, Redux, Tailwind CSS |
+| **Data** | MongoDB, MySQL, PostgreSQL, Redis |
+| **Cloud & tooling** | AWS S3, Docker, Git, GitHub Actions, Vercel, Netlify |
+| **Testing & integrations** | Playwright, Postman, OAuth2, JWT, Salesforce, Wrike, Stripe, Gemini, OpenAI |
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Ayush-2302/Ayush-2302/output/github-contribution-grid-snake-dark.svg" alt="Ayush-2302 snake animation" />
-</p>
+---
 
-<p align="center">
-  <img src="https://github-readme-streak-stats-eight.vercel.app/?user=Ayush-2302&theme=dark&hide_border=false" alt="GitHub Streak" />
-</p>
+I enjoy building systems where the details matter: correct data, predictable failure handling, clear documentation, and interfaces people can actually use.
+
+**Let's connect:** [Portfolio](https://ayush07.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/ayush-kumar-3b9798270/) · [Email](mailto:ayushkumarakt@gmail.com)
